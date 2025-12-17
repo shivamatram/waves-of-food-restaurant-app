@@ -36,7 +36,7 @@ A modern Android food delivery application built with Kotlin, featuring real-tim
 
 1. **Clone the repository**
    ```bash
-   git clone https://github.com/yourusername/WavesOfFood.git
+   git clone https://github.com/shivamatram/WavesOfFood.git
    cd WavesOfFood
    ```
 
@@ -134,7 +134,7 @@ This project is licensed under the MIT License - see the LICENSE file for detail
 ## 👤 Author
 
 **Your Name**
-- GitHub: [@yourusername](https://github.com/yourusername)
+- GitHub: [@shivamatram](https://github.com/shivamatram)
 
 ## 🙏 Acknowledgments
 
