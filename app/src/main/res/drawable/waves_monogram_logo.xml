@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="96dp"
+    android:height="96dp"
+    android:viewportWidth="96"
+    android:viewportHeight="96">
+
+    <!-- Modern Rounded Square Background -->
+    <path
+        android:pathData="M20,8 L76,8 A12,12 0 0,1 88,20 L88,76 A12,12 0 0,1 76,88 L20,88 A12,12 0 0,1 8,76 L8,20 A12,12 0 0,1 20,8 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:type="linear"
+                android:startX="20"
+                android:startY="20"
+                android:endX="76"
+                android:endY="76"
+                android:startColor="#FF6B35"
+                android:centerColor="#E63946"
+                android:endColor="#C1121F" />
+        </aapt:attr>
+    </path>
+
+    <!-- Stylized "W" Monogram -->
+    <group android:translateX="48" android:translateY="48">
+        <!-- Main W Shape with Modern Styling -->
+        <path
+            android:pathData="M-22,-8 L-16,16 L-6,0 L6,16 L12,-8"
+            android:strokeColor="#FFFFFF"
+            android:strokeWidth="5"
+            android:strokeLineCap="round"
+            android:strokeLineJoin="round" />
+        
+        <!-- Connecting Wave -->
+        <path
+            android:pathData="M-24,20 Q-12,16 0,20 T24,20"
+            android:strokeColor="#FFFFFF"
+            android:strokeWidth="3"
+            android:strokeLineCap="round"
+            android:strokeAlpha="0.8" />
+    </group>
+
+    <!-- Minimal Food Accent -->
+    <group>
+        <path
+            android:pathData="M70,30 A4,4 0 1,1 70,30.01 Z"
+            android:fillColor="#FFFFFF"
+            android:fillAlpha="0.9" />
+        <path
+            android:pathData="M70,30 A2,2 0 1,1 70,30.01 Z"
+            android:fillColor="#FFD700" />
+    </group>
+
+    <!-- Corner Accent -->
+    <path
+        android:pathData="M25,70 A2,2 0 1,1 25,70.01 Z"
+        android:fillColor="#FFFFFF"
+        android:fillAlpha="0.6" />
+
+</vector>

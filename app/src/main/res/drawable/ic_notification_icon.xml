@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp"
+    android:height="24dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24"
+    android:tint="?attr/colorOnPrimary">
+    
+    <!-- Ultra Professional Notification - Zomato Style -->
+    
+    <!-- Solid Background with Rounded Corners -->
+    <path
+        android:pathData="M4,0 L20,0 C22.21,0 24,1.79 24,4 L24,20 C24,22.21 22.21,24 20,24 L4,24 C1.79,24 0,22.21 0,20 L0,4 C0,1.79 1.79,0 4,0 Z"
+        android:fillColor="#FFFFFF" />
+    
+    <!-- Clean "W" Text - Centered -->
+    <path
+        android:pathData="M6,17 L8,9 L10,17 L12,12 L14,17 L16,9 L18,17"
+        android:strokeColor="#000000"
+        android:strokeWidth="1.2"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:fillColor="@android:color/transparent" />
+</vector>

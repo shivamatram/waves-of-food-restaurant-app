@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="50dp"
+    android:height="40dp"
+    android:viewportWidth="50"
+    android:viewportHeight="40">
+    
+    <!-- Fries container -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:strokeColor="#2C3E50"
+        android:strokeWidth="2"
+        android:pathData="M10,20 L40,20 L38,35 L12,35 Z" />
+    
+    <!-- Individual fries -->
+    <path
+        android:fillColor="#FFD700"
+        android:pathData="M15,10 L17,10 L17,30 L15,30 Z" />
+    
+    <path
+        android:fillColor="#FFD700"
+        android:pathData="M20,8 L22,8 L22,30 L20,30 Z" />
+    
+    <path
+        android:fillColor="#FFD700"
+        android:pathData="M25,12 L27,12 L27,30 L25,30 Z" />
+    
+    <path
+        android:fillColor="#FFD700"
+        android:pathData="M30,9 L32,9 L32,30 L30,30 Z" />
+    
+    <path
+        android:fillColor="#FFD700"
+        android:pathData="M35,11 L37,11 L37,30 L35,30 Z" />
+        
+</vector>

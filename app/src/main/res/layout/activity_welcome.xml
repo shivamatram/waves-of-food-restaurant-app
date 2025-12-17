@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#F8F8F8"
+    android:orientation="vertical"
+    android:padding="16dp">
+
+    <!-- Main logo container -->
+    <LinearLayout
+        android:id="@+id/logo_container"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:layout_marginTop="60dp"
+        android:layout_marginBottom="40dp"
+        android:gravity="center"
+        android:orientation="vertical">
+
+        <!-- Main logo image -->
+        <ImageView
+            android:id="@+id/main_logo"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:src="@drawable/background_start_1"
+            android:contentDescription="Waves of Food Logo"
+            android:adjustViewBounds="true"
+            android:scaleType="centerInside"
+            android:maxWidth="350dp"
+            android:maxHeight="400dp" />
+
+    </LinearLayout>
+
+    <!-- Main text image -->
+    <ImageView
+        android:id="@+id/main_text_image"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center"
+        android:layout_marginTop="20dp"
+        android:layout_marginBottom="40dp"
+        android:src="@drawable/enjoy_restaurant_quality_meals_at_home"
+        android:contentDescription="@string/enjoy_restaurant_quality_meals_at_home"
+        android:adjustViewBounds="true"
+        android:scaleType="centerInside" />
+
+    <!-- CTA Button -->
+    <Button
+        android:id="@+id/next_button"
+        android:layout_width="200dp"
+        android:layout_height="56dp"
+        android:layout_gravity="center"
+        android:layout_marginBottom="80dp"
+        android:background="@drawable/cta_button"
+        android:text="Next"
+        android:textColor="#FFFFFF"
+        android:textSize="18sp"
+        android:textStyle="bold"
+        android:fontFamily="@font/yeon_sung"
+        android:elevation="4dp"
+        android:contentDescription="Next Button" />
+
+</LinearLayout>

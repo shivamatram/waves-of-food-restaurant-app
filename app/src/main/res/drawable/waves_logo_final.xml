@@ -1,0 +1,93 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Clean Circular Background (Zomato-style) -->
+    <path
+        android:pathData="M54,6 A48,48 0 1,1 54,102 A48,48 0 1,1 54,6 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:type="linear"
+                android:startX="25"
+                android:startY="25"
+                android:endX="83"
+                android:endY="83"
+                android:startColor="#FF6B35"
+                android:endColor="#E63946" />
+        </aapt:attr>
+    </path>
+
+    <!-- Minimalist "W" with Wave Integration -->
+    <group android:translateX="54" android:translateY="54">
+        <!-- Clean W Shape -->
+        <path
+            android:pathData="M-20,-12 L-14,12 L-6,-3 L2,12 L8,-12"
+            android:strokeColor="#FFFFFF"
+            android:strokeWidth="4.5"
+            android:strokeLineCap="round"
+            android:strokeLineJoin="round" />
+    </group>
+
+    <!-- Stylized Wave Pattern -->
+    <group>
+        <path
+            android:pathData="M20,65 Q30,60 40,65 T60,65 T80,65"
+            android:strokeColor="#FFFFFF"
+            android:strokeWidth="3"
+            android:strokeLineCap="round"
+            android:strokeAlpha="0.9" />
+        
+        <path
+            android:pathData="M25,70 Q35,67 45,70 T65,70 T85,70"
+            android:strokeColor="#FFFFFF"
+            android:strokeWidth="2"
+            android:strokeLineCap="round"
+            android:strokeAlpha="0.6" />
+    </group>
+
+    <!-- Modern Food Icon -->
+    <group>
+        <!-- Delivery Container -->
+        <path
+            android:pathData="M72,30 L86,30 A2,2 0 0,1 88,32 L88,42 A2,2 0 0,1 86,44 L72,44 A2,2 0 0,1 70,42 L70,32 A2,2 0 0,1 72,30 Z"
+            android:fillColor="#FFFFFF" />
+        
+        <!-- Container Contents -->
+        <path
+            android:pathData="M75,35 A2,2 0 1,1 75,35.01 Z"
+            android:fillColor="#FF6B35" />
+        <path
+            android:pathData="M82,35 A2,2 0 1,1 82,35.01 Z"
+            android:fillColor="#FFD700" />
+        <path
+            android:pathData="M73.75,39 L81.25,39 A0.75,0.75 0 0,1 82,39.75 L82,39.75 A0.75,0.75 0 0,1 81.25,40.5 L73.75,40.5 A0.75,0.75 0 0,1 73,39.75 L73,39.75 A0.75,0.75 0 0,1 73.75,39 Z"
+            android:fillColor="#32CD32" />
+    </group>
+
+    <!-- Minimal Speed Lines -->
+    <group>
+        <path
+            android:pathData="M25,80 L32,78"
+            android:strokeColor="#FFFFFF"
+            android:strokeWidth="2.5"
+            android:strokeLineCap="round"
+            android:strokeAlpha="0.8" />
+        <path
+            android:pathData="M25,85 L30,84"
+            android:strokeColor="#FFFFFF"
+            android:strokeWidth="2"
+            android:strokeLineCap="round"
+            android:strokeAlpha="0.6" />
+    </group>
+
+    <!-- Clean Accent Dot -->
+    <path
+        android:pathData="M80,25 A2,2 0 1,1 80,25.01 Z"
+        android:fillColor="#FFFFFF"
+        android:fillAlpha="0.7" />
+
+</vector>

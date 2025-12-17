@@ -1,0 +1,94 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="320dp"
+    android:height="320dp"
+    android:viewportWidth="320"
+    android:viewportHeight="320">
+    
+    <!-- Pink background circle -->
+    <path
+        android:fillColor="#E8B4B8"
+        android:pathData="M160,20 C230,20 290,80 290,150 C290,220 230,280 160,280 C90,280 30,220 30,150 C30,80 90,20 160,20 Z" />
+    
+    <!-- Main dark circular plate -->
+    <path
+        android:fillColor="#2C3E50"
+        android:pathData="M160,60 C210,60 250,100 250,150 C250,200 210,240 160,240 C110,240 70,200 70,150 C70,100 110,60 160,60 Z" />
+    
+    <!-- White wrapped food/burrito -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M130,120 C130,110 135,100 145,100 L175,100 C185,100 190,110 190,120 L190,160 C190,170 185,180 175,180 L145,180 C135,180 130,170 130,160 Z" />
+    
+    <!-- Red/pink filling inside the wrap -->
+    <path
+        android:fillColor="#E74C3C"
+        android:pathData="M135,125 L185,125 L185,155 L135,155 Z" />
+    
+    <!-- Food items/vegetables sticking out -->
+    <path
+        android:fillColor="#27AE60"
+        android:pathData="M140,105 L145,115 L150,105 L155,115 L160,105 L165,115 L170,105 L175,115 L180,105" />
+    
+    <!-- Red tomato pieces -->
+    <path
+        android:fillColor="#E74C3C"
+        android:pathData="M145,110 C150,110 155,112 155,115 C155,118 150,120 145,120 C140,120 135,118 135,115 C135,112 140,110 145,110 Z" />
+    
+    <path
+        android:fillColor="#E74C3C"
+        android:pathData="M165,110 C170,110 175,112 175,115 C175,118 170,120 165,120 C160,120 155,118 155,115 C155,112 160,110 165,110 Z" />
+    
+    <!-- Coffee cup on the right -->
+    <path
+        android:fillColor="#2C3E50"
+        android:pathData="M220,100 C235,100 245,110 245,120 L245,140 C245,150 235,160 220,160 L210,160 C200,160 190,150 190,140 L190,120 C190,110 200,100 210,100 Z" />
+    
+    <!-- Coffee liquid -->
+    <path
+        android:fillColor="#8B4513"
+        android:pathData="M195,105 L240,105 L240,135 C240,145 230,155 220,155 L210,155 C200,155 195,145 195,135 Z" />
+    
+    <!-- Coffee cup handle -->
+    <path
+        android:strokeColor="#2C3E50"
+        android:strokeWidth="4"
+        android:fillType="nonZero"
+        android:pathData="M245,115 C255,115 260,120 260,130 C260,140 255,145 245,145" />
+    
+    <!-- Spoon in coffee -->
+    <path
+        android:fillColor="#BDC3C7"
+        android:pathData="M225,95 L230,110 L228,112 L223,97 Z" />
+    
+    <!-- Small decorative food elements around -->
+    <path
+        android:fillColor="#E74C3C"
+        android:pathData="M100,172 C104.4,172 108,175.6 108,180 C108,184.4 104.4,188 100,188 C95.6,188 92,184.4 92,180 C92,175.6 95.6,172 100,172 Z" />
+    
+    <path
+        android:fillColor="#E74C3C"
+        android:pathData="M95,175 L105,175 L100,185 Z" />
+    
+    <!-- Small circular food items -->
+    <path
+        android:fillColor="#F39C12"
+        android:pathData="M240,170 C245.5,170 250,174.5 250,180 C250,185.5 245.5,190 240,190 C234.5,190 230,185.5 230,180 C230,174.5 234.5,170 240,170 Z" />
+    
+    <path
+        android:fillColor="#F39C12"
+        android:pathData="M260,192 C264.4,192 268,195.6 268,200 C268,204.4 264.4,208 260,208 C255.6,208 252,204.4 252,200 C252,195.6 255.6,192 260,192 Z" />
+    
+    <path
+        android:fillColor="#F39C12"
+        android:pathData="M250,214 C253.3,214 256,216.7 256,220 C256,223.3 253.3,226 250,226 C246.7,226 244,223.3 244,220 C244,216.7 246.7,214 250,214 Z" />
+    
+    <!-- Small decorative leaves -->
+    <path
+        android:fillColor="#27AE60"
+        android:pathData="M80,160 C85,155 90,160 85,165 C80,170 75,165 80,160 Z" />
+    
+    <path
+        android:fillColor="#27AE60"
+        android:pathData="M90,200 C95,195 100,200 95,205 C90,210 85,205 90,200 Z" />
+</vector>

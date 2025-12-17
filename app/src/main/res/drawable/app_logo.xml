@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="120dp"
+    android:height="120dp"
+    android:viewportWidth="120"
+    android:viewportHeight="120">
+    
+    <!-- Background Circle -->
+    <path
+        android:fillColor="@color/primary_red"
+        android:pathData="M60,60m-50,0a50,50 0,1 1,100 0a50,50 0,1 1,-100 0" />
+    
+    <!-- Food Bowl -->
+    <path
+        android:fillColor="@color/white"
+        android:pathData="M35,55 Q35,45 45,45 L75,45 Q85,45 85,55 L85,70 Q85,80 75,80 L45,80 Q35,80 35,70 Z" />
+    
+    <!-- Food Items -->
+    <path
+        android:fillColor="@color/primary_red"
+        android:pathData="M50,60m-4,0a4,4 0,1 1,8 0a4,4 0,1 1,-8 0" />
+    
+    <path
+        android:fillColor="@color/offer_green"
+        android:pathData="M65,58m-3,0a3,3 0,1 1,6 0a3,3 0,1 1,-6 0" />
+    
+    <path
+        android:fillColor="@color/warning"
+        android:pathData="M55,68m-3,0a3,3 0,1 1,6 0a3,3 0,1 1,-6 0" />
+    
+    <!-- Waves -->
+    <path
+        android:fillColor="@android:color/transparent"
+        android:strokeColor="@color/secondary_blue"
+        android:strokeWidth="3"
+        android:pathData="M20,35 Q30,30 40,35 Q50,40 60,35 Q70,30 80,35 Q90,40 100,35" />
+    
+</vector>

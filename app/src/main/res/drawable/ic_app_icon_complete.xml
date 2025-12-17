@@ -1,0 +1,355 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="192dp"
+    android:height="192dp"
+    android:viewportWidth="192"
+    android:viewportHeight="192">
+    
+    <!-- Main Background Circle with Gradient -->
+    <path
+        android:pathData="M96,0 C149.02,0 192,42.98 192,96 C192,149.02 149.02,192 96,192 C42.98,192 0,149.02 0,96 C0,42.98 42.98,0 96,0 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:startColor="#FF8A50"
+                android:centerColor="#E74C3C"
+                android:endColor="#C0392B"
+                android:type="radial"
+                android:centerX="96"
+                android:centerY="96"
+                android:gradientRadius="120" />
+        </aapt:attr>
+    </path>
+    
+    <!-- Outer Ring Shadow -->
+    <path
+        android:pathData="M96,10 C143.36,10 182,48.64 182,96 C182,143.36 143.36,182 96,182 C48.64,182 10,143.36 10,96 C10,48.64 48.64,10 96,10 Z M96,14 C141.15,14 178,50.85 178,96 C178,141.15 141.15,178 96,178 C50.85,178 14,141.15 14,96 C14,50.85 50.85,14 96,14 Z"
+        android:fillColor="#20000000" />
+    
+    <!-- Decorative Background Elements -->
+    <path
+        android:pathData="M40,28 C46.63,28 52,33.37 52,40 C52,46.63 46.63,52 40,52 C33.37,52 28,46.63 28,40 C28,33.37 33.37,28 40,28 Z"
+        android:fillColor="#40FFFFFF" />
+    
+    <path
+        android:pathData="M152,30 C157.52,30 162,34.48 162,40 C162,45.52 157.52,50 152,50 C146.48,50 142,45.52 142,40 C142,34.48 146.48,30 152,30 Z"
+        android:fillColor="#30FFFFFF" />
+    
+    <path
+        android:pathData="M40,144 C44.42,144 48,147.58 48,152 C48,156.42 44.42,160 40,160 C35.58,160 32,156.42 32,152 C32,147.58 35.58,144 40,144 Z"
+        android:fillColor="#25FFFFFF" />
+    
+    <path
+        android:pathData="M152,141 C158.08,141 163,145.92 163,152 C163,158.08 158.08,163 152,163 C145.92,163 141,158.08 141,152 C141,145.92 145.92,141 152,141 Z"
+        android:fillColor="#35FFFFFF" />
+    
+    <!-- Food Pattern Background -->
+    <path
+        android:pathData="M30,80 Q50,60 70,80 Q50,100 30,80"
+        android:fillColor="#20FFFFFF" />
+    
+    <path
+        android:pathData="M122,40 Q142,20 162,40 Q142,60 122,40"
+        android:fillColor="#18FFFFFF" />
+    
+    <path
+        android:pathData="M30,130 Q50,110 70,130 Q50,150 30,130"
+        android:fillColor="#22FFFFFF" />
+    
+    <path
+        android:pathData="M122,152 Q142,132 162,152 Q142,172 122,152"
+        android:fillColor="#20FFFFFF" />
+    
+    <!-- Central White Plate -->
+    <path
+        android:pathData="M96,40 C126.93,40 152,65.07 152,96 C152,126.93 126.93,152 96,152 C65.07,152 40,126.93 40,96 C40,65.07 65.07,40 96,40 Z"
+        android:fillColor="#FFFFFF"
+        android:strokeColor="#F8F9FA"
+        android:strokeWidth="3" />
+    
+    <!-- Plate Inner Shadow -->
+    <path
+        android:pathData="M96,46 C123.06,46 146,68.94 146,96 C146,123.06 123.06,146 96,146 C68.94,146 46,123.06 46,96 C46,68.94 68.94,46 96,46 Z"
+        android:fillColor="#08000000" />
+    
+    <!-- Plate Rim -->
+    <path
+        android:pathData="M96,46 C123.06,46 146,68.94 146,96 C146,123.06 123.06,146 96,146 C68.94,146 46,123.06 46,96 C46,68.94 68.94,46 96,46 Z M96,48 C121.96,48 144,70.04 144,96 C144,121.96 121.96,144 96,144 C70.04,144 48,121.96 48,96 C48,70.04 70.04,48 96,48 Z"
+        android:fillColor="#E9ECEF" />
+    
+    <!-- Burger Base Bun -->
+    <path
+        android:pathData="M64,110 C64,104.48 77.91,100 96,100 C114.09,100 128,104.48 128,110 C128,115.52 114.09,120 96,120 C77.91,120 64,115.52 64,110 Z"
+        android:fillColor="#DEB887" />
+    
+    <!-- Burger Base Bun Shadow -->
+    <path
+        android:pathData="M66,112 C66,107.58 79.43,104 96,104 C112.57,104 126,107.58 126,112 C126,116.42 112.57,120 96,120 C79.43,120 66,116.42 66,112 Z"
+        android:fillColor="#CD853F" />
+    
+    <!-- Burger Patty -->
+    <path
+        android:pathData="M68,104 C68,98.93 80.54,97 96,97 C111.46,97 124,98.93 124,104 C124,109.07 111.46,111 96,111 C80.54,111 68,109.07 68,104 Z"
+        android:fillColor="#8B4513" />
+    
+    <!-- Patty Texture -->
+    <path
+        android:pathData="M70,102 C70,98.13 81.19,97 96,97 C110.81,97 122,98.13 122,102 C122,105.87 110.81,107 96,107 C81.19,107 70,105.87 70,102 Z"
+        android:fillColor="#A0522D" />
+    
+    <!-- Lettuce Layer -->
+    <path
+        android:pathData="M68,100 Q76,92 84,100 Q92,92 100,100 Q108,92 116,100 Q124,92 132,100 L128,104 Q120,96 112,104 Q104,96 96,104 Q88,96 80,104 Q72,96 68,100"
+        android:fillColor="#228B22" />
+    
+    <!-- Lettuce Highlights -->
+    <path
+        android:pathData="M70,98 Q78,90 86,98 Q94,90 102,98 Q110,90 118,98 Q126,90 130,98"
+        android:strokeColor="#32CD32"
+        android:strokeWidth="2"
+        android:fillColor="@android:color/transparent" />
+    
+    <!-- Tomato Slices -->
+    <path
+        android:pathData="M80,93 C82.76,93 85,95.24 85,98 C85,100.76 82.76,103 80,103 C77.24,103 75,100.76 75,98 C75,95.24 77.24,93 80,93 Z"
+        android:fillColor="#FF6347" />
+    
+    <path
+        android:pathData="M96,90 C99.31,90 102,92.69 102,96 C102,99.31 99.31,102 96,102 C92.69,102 90,99.31 90,96 C90,92.69 92.69,90 96,90 Z"
+        android:fillColor="#FF6347" />
+    
+    <path
+        android:pathData="M112,93 C114.76,93 117,95.24 117,98 C117,100.76 114.76,103 112,103 C109.24,103 107,100.76 107,98 C107,95.24 109.24,93 112,93 Z"
+        android:fillColor="#FF6347" />
+    
+    <!-- Tomato Seeds -->
+    <path
+        android:pathData="M94,95 C94.55,95 95,95.45 95,96 C95,96.55 94.55,97 94,97 C93.45,97 93,96.55 93,96 C93,95.45 93.45,95 94,95 Z"
+        android:fillColor="#FFE4E1" />
+    
+    <path
+        android:pathData="M98,93 C98.55,93 99,93.45 99,94 C99,94.55 98.55,95 98,95 C97.45,95 97,94.55 97,94 C97,93.45 97.45,93 98,93 Z"
+        android:fillColor="#FFE4E1" />
+    
+    <!-- Cheese Layer -->
+    <path
+        android:pathData="M72,94 L120,94 L118,98 L74,98 Z"
+        android:fillColor="#FFD700" />
+    
+    <!-- Cheese Holes -->
+    <path
+        android:pathData="M85,94.5 C86.38,94.5 87.5,95.62 87.5,97 C87.5,98.38 86.38,99.5 85,99.5 C83.62,99.5 82.5,98.38 82.5,97 C82.5,95.62 83.62,94.5 85,94.5 Z"
+        android:fillColor="#FFF8DC" />
+    
+    <path
+        android:pathData="M107,94.5 C108.38,94.5 109.5,95.62 109.5,97 C109.5,98.38 108.38,99.5 107,99.5 C105.62,99.5 104.5,98.38 104.5,97 C104.5,95.62 105.62,94.5 107,94.5 Z"
+        android:fillColor="#FFF8DC" />
+    
+    <!-- Top Bun -->
+    <path
+        android:pathData="M64,90 Q96,76 128,90 Q124,86 96,82 Q68,86 64,90"
+        android:fillColor="#DEB887" />
+    
+    <!-- Top Bun Highlight -->
+    <path
+        android:pathData="M68,88 Q96,78 124,88 Q120,84 96,80 Q72,84 68,88"
+        android:fillColor="#F5DEB3" />
+    
+    <!-- Sesame Seeds -->
+    <path
+        android:pathData="M85,82 C87.21,82 89,83.79 89,86 C89,88.21 87.21,90 85,90 C82.79,90 81,88.21 81,86 C81,83.79 82.79,82 85,82 Z"
+        android:fillColor="#F5DEB3" />
+    
+    <path
+        android:pathData="M96,80 C98.21,80 100,81.79 100,84 C100,86.21 98.21,88 96,88 C93.79,88 92,86.21 92,84 C92,81.79 93.79,80 96,80 Z"
+        android:fillColor="#F5DEB3" />
+    
+    <path
+        android:pathData="M107,82 C109.21,82 111,83.79 111,86 C111,88.21 109.21,90 107,90 C104.79,90 103,88.21 103,86 C103,83.79 104.79,82 107,82 Z"
+        android:fillColor="#F5DEB3" />
+    
+    <path
+        android:pathData="M78,85.5 C79.38,85.5 80.5,86.62 80.5,88 C80.5,89.38 79.38,90.5 78,90.5 C76.62,90.5 75.5,89.38 75.5,88 C75.5,86.62 76.62,85.5 78,85.5 Z"
+        android:fillColor="#F5DEB3" />
+    
+    <path
+        android:pathData="M114,85.5 C115.38,85.5 116.5,86.62 116.5,88 C116.5,89.38 115.38,90.5 114,90.5 C112.62,90.5 111.5,89.38 111.5,88 C111.5,86.62 112.62,85.5 114,85.5 Z"
+        android:fillColor="#F5DEB3" />
+    
+    <!-- Fork (Left Side) -->
+    <path
+        android:pathData="M50,68 L54,68 L54,88 L50,88 Z"
+        android:fillColor="#C0C0C0" />
+    
+    <!-- Fork Handle Detail -->
+    <path
+        android:pathData="M50,84 L54,84 L54,88 L50,88 Z"
+        android:fillColor="#A9A9A9" />
+    
+    <!-- Fork Prongs -->
+    <path
+        android:pathData="M46,64 L48,64 L48,72 L46,72 Z"
+        android:fillColor="#C0C0C0" />
+    
+    <path
+        android:pathData="M50,64 L52,64 L52,72 L50,72 Z"
+        android:fillColor="#C0C0C0" />
+    
+    <path
+        android:pathData="M54,64 L56,64 L56,72 L54,72 Z"
+        android:fillColor="#C0C0C0" />
+    
+    <path
+        android:pathData="M58,64 L60,64 L60,72 L58,72 Z"
+        android:fillColor="#C0C0C0" />
+    
+    <!-- Knife (Right Side) -->
+    <path
+        android:pathData="M138,68 L142,68 L142,88 L138,88 Z"
+        android:fillColor="#C0C0C0" />
+    
+    <!-- Knife Handle Detail -->
+    <path
+        android:pathData="M138,84 L142,84 L142,88 L138,88 Z"
+        android:fillColor="#A9A9A9" />
+    
+    <!-- Knife Blade -->
+    <path
+        android:pathData="M136,64 L144,64 L142,72 L138,72 Z"
+        android:fillColor="#E6E6FA" />
+    
+    <!-- Blade Edge -->
+    <path
+        android:pathData="M136,64 L144,64 L143,66 L137,66 Z"
+        android:fillColor="#FFFFFF" />
+    
+    <!-- Steam Lines -->
+    <path
+        android:pathData="M80,72 Q82,64 80,56"
+        android:strokeColor="#E0E0E0"
+        android:strokeWidth="3"
+        android:strokeLineCap="round"
+        android:fillColor="@android:color/transparent" />
+    
+    <path
+        android:pathData="M96,68 Q98,60 96,52"
+        android:strokeColor="#E0E0E0"
+        android:strokeWidth="3"
+        android:strokeLineCap="round"
+        android:fillColor="@android:color/transparent" />
+    
+    <path
+        android:pathData="M112,72 Q114,64 112,56"
+        android:strokeColor="#E0E0E0"
+        android:strokeWidth="3"
+        android:strokeLineCap="round"
+        android:fillColor="@android:color/transparent" />
+    
+    <!-- Additional Steam -->
+    <path
+        android:pathData="M88,70 Q90,62 88,54"
+        android:strokeColor="#F0F0F0"
+        android:strokeWidth="2"
+        android:strokeLineCap="round"
+        android:fillColor="@android:color/transparent" />
+    
+    <path
+        android:pathData="M104,70 Q106,62 104,54"
+        android:strokeColor="#F0F0F0"
+        android:strokeWidth="2"
+        android:strokeLineCap="round"
+        android:fillColor="@android:color/transparent" />
+    
+    <!-- Wave Elements (Bottom) -->
+    <path
+        android:pathData="M32,130 Q48,122 64,130 Q80,138 96,130 Q112,122 128,130 Q144,138 160,130"
+        android:strokeColor="#40FFFFFF"
+        android:strokeWidth="4"
+        android:strokeLineCap="round"
+        android:fillColor="@android:color/transparent" />
+    
+    <path
+        android:pathData="M32,140 Q48,132 64,140 Q80,148 96,140 Q112,132 128,140 Q144,148 160,140"
+        android:strokeColor="#30FFFFFF"
+        android:strokeWidth="4"
+        android:strokeLineCap="round"
+        android:fillColor="@android:color/transparent" />
+    
+    <path
+        android:pathData="M32,150 Q48,142 64,150 Q80,158 96,150 Q112,142 128,150 Q144,158 160,150"
+        android:strokeColor="#25FFFFFF"
+        android:strokeWidth="3"
+        android:strokeLineCap="round"
+        android:fillColor="@android:color/transparent" />
+    
+    <!-- Heart Icon (Love for Food) -->
+    <path
+        android:pathData="M96,42 C96,42 84,30 72,42 C66,48 66,58 72,64 L96,88 L120,64 C126,58 126,48 120,42 C108,30 96,42 96,42 Z"
+        android:fillColor="#FF69B4"
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="2" />
+    
+    <!-- Heart Highlight -->
+    <path
+        android:pathData="M96,44 C96,44 86,34 76,44 C72,48 72,56 76,60 L96,80 L116,60 C120,56 120,48 116,44 C106,34 96,44 96,44 Z"
+        android:fillColor="#FFB6C1" />
+    
+    <!-- Sparkle Effects -->
+    <path
+        android:pathData="M40,52 L44,56 L40,60 L36,56 Z"
+        android:fillColor="#FFD700" />
+    
+    <path
+        android:pathData="M152,60 L156,64 L152,68 L148,64 Z"
+        android:fillColor="#FFD700" />
+    
+    <path
+        android:pathData="M48,140 L52,144 L48,148 L44,144 Z"
+        android:fillColor="#FFD700" />
+    
+    <path
+        android:pathData="M144,140 L148,144 L144,148 L140,144 Z"
+        android:fillColor="#FFD700" />
+    
+    <!-- Large Stars -->
+    <path
+        android:pathData="M32,44 L34,48 L38,48 L35,51 L36,55 L32,53 L28,55 L29,51 L26,48 L30,48 Z"
+        android:fillColor="#FFFFFF" />
+    
+    <path
+        android:pathData="M160,44 L162,48 L166,48 L163,51 L164,55 L160,53 L156,55 L157,51 L154,48 L158,48 Z"
+        android:fillColor="#FFFFFF" />
+    
+    <path
+        android:pathData="M32,148 L34,152 L38,152 L35,155 L36,159 L32,157 L28,159 L29,155 L26,152 L30,152 Z"
+        android:fillColor="#FFFFFF" />
+    
+    <path
+        android:pathData="M160,148 L162,152 L166,152 L163,155 L164,159 L160,157 L156,159 L157,155 L154,152 L158,152 Z"
+        android:fillColor="#FFFFFF" />
+    
+    <!-- Small Decorative Dots -->
+    <path
+        android:pathData="M60,58 C61.1,58 62,58.9 62,60 C62,61.1 61.1,62 60,62 C58.9,62 58,61.1 58,60 C58,58.9 58.9,58 60,58 Z"
+        android:fillColor="#40FFFFFF" />
+    
+    <path
+        android:pathData="M132,58 C133.1,58 134,58.9 134,60 C134,61.1 133.1,62 132,62 C130.9,62 130,61.1 130,60 C130,58.9 130.9,58 132,58 Z"
+        android:fillColor="#40FFFFFF" />
+    
+    <path
+        android:pathData="M60,130 C61.1,130 62,130.9 62,132 C62,133.1 61.1,134 60,134 C58.9,134 58,133.1 58,132 C58,130.9 58.9,130 60,130 Z"
+        android:fillColor="#40FFFFFF" />
+    
+    <path
+        android:pathData="M132,130 C133.1,130 134,130.9 134,132 C134,133.1 133.1,134 132,134 C130.9,134 130,133.1 130,132 C130,130.9 130.9,130 132,130 Z"
+        android:fillColor="#40FFFFFF" />
+    
+    <!-- App Name Curve (Bottom) -->
+    <path
+        android:pathData="M40,170 Q96,160 152,170"
+        android:strokeColor="#40FFFFFF"
+        android:strokeWidth="2"
+        android:strokeLineCap="round"
+        android:fillColor="@android:color/transparent" />
+</vector>

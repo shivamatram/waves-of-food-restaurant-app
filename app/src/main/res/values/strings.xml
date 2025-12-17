@@ -1,0 +1,16 @@
+<resources>
+    <string name="app_name">Waves Of Food</string>
+    <string name="enjoy_restaurant_quality_meals_at_home">Enjoy Restaurant Quality Meals at Home</string>
+    
+    <!-- Facebook Login Configuration -->
+    <string name="facebook_app_id">1234567890123456</string>
+    <string name="facebook_client_token">abcdef1234567890abcdef1234567890</string>
+    <string name="fb_login_protocol_scheme">fb1234567890123456</string>
+    
+    <!-- Google Sign-In Configuration -->
+    <string name="default_web_client_id">123456789012-abcdefghijklmnopqrstuvwxyz123456.apps.googleusercontent.com</string>
+    
+    <!-- Navigation Drawer Strings -->
+    <string name="navigation_drawer_open">Open navigation drawer</string>
+    <string name="navigation_drawer_close">Close navigation drawer</string>
+</resources>

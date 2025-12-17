@@ -1,0 +1,232 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#F8F8F8"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="24dp"
+        android:gravity="center">
+
+        <!-- Logo Section -->
+        <ImageView
+            android:id="@+id/logo"
+            android:layout_width="120dp"
+            android:layout_height="120dp"
+            android:layout_marginTop="40dp"
+            android:layout_marginBottom="20dp"
+            android:src="@drawable/waves_logo_final"
+            android:contentDescription="Waves of Food Logo"
+            android:scaleType="centerInside" />
+
+        <!-- App Title Image -->
+        <ImageView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="8dp"
+            android:src="@drawable/waves_of_food"
+            android:contentDescription="Waves Of Food"
+            android:adjustViewBounds="true"
+            android:scaleType="centerInside" />
+
+        <!-- Subtitle Image -->
+        <ImageView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="30dp"
+            android:src="@drawable/deliever_favorite_food"
+            android:contentDescription="Deliver Favorite Food"
+            android:adjustViewBounds="true"
+            android:scaleType="centerInside" />
+
+        <!-- Login Title Image -->
+        <ImageView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="40dp"
+            android:src="@drawable/login_to_your_account"
+            android:contentDescription="Login To Your Account"
+            android:adjustViewBounds="true"
+            android:fontFamily = "@font/yeon_sung"
+            android:scaleType="centerInside" />
+
+        <!-- Email Input -->
+        <EditText
+            android:id="@+id/email_edit_text"
+            android:layout_width="match_parent"
+            android:layout_height="56dp"
+            android:layout_marginBottom="16dp"
+            android:background="@drawable/input_background"
+            android:hint="Email or Phone Number"
+            android:textColorHint="#AAAAAA"
+            android:textColor="#333333"
+            android:textSize="16sp"
+            android:padding="16dp"
+            android:inputType="textEmailAddress"
+            android:fontFamily="sans-serif" />
+
+        <!-- Password Input -->
+        <EditText
+            android:id="@+id/password_edit_text"
+            android:layout_width="match_parent"
+            android:layout_height="56dp"
+            android:layout_marginBottom="16dp"
+            android:background="@drawable/input_background"
+            android:hint="Password"
+            android:textColorHint="#AAAAAA"
+            android:textColor="#333333"
+            android:textSize="16sp"
+            android:padding="16dp"
+            android:inputType="textPassword"
+            android:fontFamily="sans-serif" />
+
+        <!-- Forgot Password Link -->
+        <TextView
+            android:id="@+id/forgot_password_text"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center"
+            android:layout_marginBottom="30dp"
+            android:text="Forgot Password?"
+            android:textColor="#C0392B"
+            android:textSize="14sp"
+            android:textStyle="bold"
+            android:fontFamily="@font/yeon_sung"
+            android:clickable="true"
+            android:focusable="true"
+            android:background="?android:attr/selectableItemBackground"
+            android:padding="8dp" />
+
+        <!-- Or Continue With Image -->
+        <ImageView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="24dp"
+            android:src="@drawable/or_continue_with"
+            android:contentDescription="Or Continue With"
+            android:adjustViewBounds="true"
+            android:scaleType="centerInside" />
+
+        <!-- Social Login Buttons -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="20dp"
+            android:orientation="horizontal"
+            android:gravity="center">
+
+            <!-- Facebook Button -->
+            <RelativeLayout
+                android:id="@+id/facebook_button"
+                android:layout_width="200dp"
+                android:layout_height="56dp"
+                android:layout_marginEnd="8dp"
+                android:background="@drawable/social_button_background"
+                android:clickable="true"
+                android:focusable="true"
+                android:padding="12dp">
+
+                <ImageView
+                    android:id="@+id/facebook_icon"
+                    android:layout_width="32dp"
+                    android:layout_height="32dp"
+                    android:layout_alignParentStart="true"
+                    android:layout_centerVertical="true"
+                    android:layout_marginStart="8dp"
+                    android:layout_marginEnd="12dp"
+                    android:src="@drawable/facebook_3_1"
+                    android:contentDescription="Facebook Icon"
+                    android:scaleType="centerInside"
+                    android:background="@drawable/circle_background" />
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_toEndOf="@id/facebook_icon"
+                    android:layout_centerVertical="true"
+                    android:text="Facebook"
+                    android:textColor="#333333"
+                    android:textSize="16sp"
+                    android:textStyle="normal"
+                    android:fontFamily="sans-serif-medium" />
+
+            </RelativeLayout>
+
+            <!-- Google Button -->
+            <RelativeLayout
+                android:id="@+id/google_button"
+                android:layout_width="200dp"
+                android:layout_height="56dp"
+                android:layout_marginStart="8dp"
+                android:background="@drawable/social_button_background"
+                android:clickable="true"
+                android:focusable="true"
+                android:padding="12dp">
+
+                <ImageView
+                    android:id="@+id/google_icon"
+                    android:layout_width="32dp"
+                    android:layout_height="32dp"
+                    android:layout_alignParentStart="true"
+                    android:layout_centerVertical="true"
+                    android:layout_marginStart="8dp"
+                    android:layout_marginEnd="12dp"
+                    android:src="@drawable/google_icon_1"
+                    android:contentDescription="Google Icon"
+                    android:scaleType="centerInside"
+                    android:background="@drawable/circle_background" />
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_toEndOf="@id/google_icon"
+                    android:layout_centerVertical="true"
+                    android:text="Google"
+                    android:textColor="#333333"
+                    android:textSize="16sp"
+                    android:textStyle="normal"
+                    android:fontFamily="sans-serif-medium" />
+
+            </RelativeLayout>
+
+        </LinearLayout>
+
+        <!-- Login Button -->
+        <Button
+            android:id="@+id/login_button"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="20dp"
+            android:background="@drawable/cta_button_login"
+            android:text="Login"
+            android:textColor="#FFFFFF"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:fontFamily="@font/yeon_sung"
+            android:minWidth="0dp"
+            android:minHeight="0dp"
+            android:padding="0dp"
+            android:elevation="4dp"
+            android:contentDescription="Login Button" />
+
+        <!-- Sign Up Text Image -->
+        <ImageView
+            android:id="@+id/sign_up_text"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="40dp"
+            android:src="@drawable/dont_have_account"
+            android:contentDescription="Don't Have Account?"
+            android:adjustViewBounds="true"
+            android:scaleType="centerInside"
+            android:clickable="true"
+            android:focusable="true"
+            android:background="?android:attr/selectableItemBackground" />
+
+    </LinearLayout>
+
+</ScrollView>

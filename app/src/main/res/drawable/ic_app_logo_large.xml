@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="256dp"
+    android:height="256dp"
+    android:viewportWidth="256"
+    android:viewportHeight="256">
+    
+    <!-- Simplified Large Logo -->
+    
+    <!-- Background Circle -->
+    <path
+        android:pathData="M128,8 C194.27,8 248,61.73 248,128 C248,194.27 194.27,248 128,248 C61.73,248 8,194.27 8,128 C8,61.73 61.73,8 128,8 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:startColor="#FF9A56"
+                android:centerColor="#E74C3C"
+                android:endColor="#C0392B"
+                android:type="radial"
+                android:centerX="128"
+                android:centerY="128"
+                android:gradientRadius="140" />
+        </aapt:attr>
+    </path>
+    
+    <!-- Central Plate -->
+    <path
+        android:pathData="M128,58 C166.66,58 198,89.34 198,128 C198,166.66 166.66,198 128,198 C89.34,198 58,166.66 58,128 C58,89.34 89.34,58 128,58 Z"
+        android:fillColor="#FFFFFF"
+        android:strokeColor="#F8F9FA"
+        android:strokeWidth="4" />
+    
+    <!-- Burger Base -->
+    <path
+        android:pathData="M88,148 C88,136.95 105.91,136 128,136 C150.09,136 168,136.95 168,148 C168,159.05 150.09,160 128,160 C105.91,160 88,159.05 88,148 Z"
+        android:fillColor="#DEB887" />
+    
+    <!-- Burger Patty -->
+    <path
+        android:pathData="M92,140 C92,132.27 107.43,132 128,132 C148.57,132 164,132.27 164,140 C164,147.73 148.57,148 128,148 C107.43,148 92,147.73 92,140 Z"
+        android:fillColor="#8B4513" />
+    
+    <!-- Lettuce -->
+    <path
+        android:pathData="M96,136 Q108,128 120,136 Q132,128 144,136 Q156,128 168,136"
+        android:strokeColor="#228B22"
+        android:strokeWidth="4"
+        android:fillColor="@android:color/transparent" />
+    
+    <!-- Cheese -->
+    <path
+        android:pathData="M100,128 L156,128 L154,132 L102,132 Z"
+        android:fillColor="#FFD700" />
+    
+    <!-- Top Bun -->
+    <path
+        android:pathData="M88,124 Q128,112 168,124 Q160,120 128,116 Q96,120 88,124"
+        android:fillColor="#DEB887" />
+    
+    <!-- Steam -->
+    <path
+        android:pathData="M116,108 Q118,100 116,92"
+        android:strokeColor="#E0E0E0"
+        android:strokeWidth="3"
+        android:strokeLineCap="round"
+        android:fillColor="@android:color/transparent" />
+    
+    <path
+        android:pathData="M128,106 Q130,98 128,90"
+        android:strokeColor="#E0E0E0"
+        android:strokeWidth="3"
+        android:strokeLineCap="round"
+        android:fillColor="@android:color/transparent" />
+    
+    <path
+        android:pathData="M140,108 Q142,100 140,92"
+        android:strokeColor="#E0E0E0"
+        android:strokeWidth="3"
+        android:strokeLineCap="round"
+        android:fillColor="@android:color/transparent" />
+    
+    <!-- Heart -->
+    <path
+        android:pathData="M128,80 C128,80 116,68 104,80 C98,86 98,96 104,102 L128,126 L152,102 C158,96 158,86 152,80 C140,68 128,80 128,80 Z"
+        android:fillColor="#FF69B4"
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="2" />
+</vector>

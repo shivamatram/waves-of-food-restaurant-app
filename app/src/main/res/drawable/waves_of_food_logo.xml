@@ -1,0 +1,99 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="120dp"
+    android:height="120dp"
+    android:viewportWidth="120"
+    android:viewportHeight="120">
+
+    <!-- Background Circle with Gradient -->
+    <group>
+        <path
+            android:pathData="M60,10 A50,50 0 1,1 60,110 A50,50 0 1,1 60,10 Z"
+            android:fillType="evenOdd">
+            <aapt:attr name="android:fillColor">
+                <gradient
+                    android:type="radial"
+                    android:centerX="60"
+                    android:centerY="60"
+                    android:gradientRadius="50"
+                    android:startColor="#FF6B35"
+                    android:endColor="#E63946" />
+            </aapt:attr>
+        </path>
+    </group>
+
+    <!-- Wave Pattern (representing "Waves") -->
+    <group>
+        <path
+            android:pathData="M20,45 Q30,35 40,45 T60,45 T80,45 T100,45"
+            android:strokeColor="#FFFFFF"
+            android:strokeWidth="3"
+            android:strokeLineCap="round" />
+        <path
+            android:pathData="M20,55 Q30,45 40,55 T60,55 T80,55 T100,55"
+            android:strokeColor="#FFFFFF"
+            android:strokeWidth="2.5"
+            android:strokeLineCap="round"
+            android:strokeAlpha="0.8" />
+        <path
+            android:pathData="M20,65 Q30,55 40,65 T60,65 T80,65 T100,65"
+            android:strokeColor="#FFFFFF"
+            android:strokeWidth="2"
+            android:strokeLineCap="round"
+            android:strokeAlpha="0.6" />
+    </group>
+
+    <!-- Food Bowl/Plate -->
+    <group>
+        <path
+            android:pathData="M35,75 A25,8 0 1,1 85,75 A25,8 0 1,1 35,75 Z"
+            android:fillColor="#FFFFFF" />
+        <path
+            android:pathData="M37,73 A23,6 0 1,1 83,73 A23,6 0 1,1 37,73 Z"
+            android:fillColor="#FFF3E0" />
+    </group>
+
+    <!-- Food Items on Plate -->
+    <group>
+        <!-- Main dish (burger/sandwich) -->
+        <path
+            android:pathData="M47,70 A8,4 0 1,1 63,70 A8,4 0 1,1 47,70 Z"
+            android:fillColor="#8B4513" />
+        <path
+            android:pathData="M48,68 A7,3 0 1,1 62,68 A7,3 0 1,1 48,68 Z"
+            android:fillColor="#D2691E" />
+        
+        <!-- Side items -->
+        <path
+            android:pathData="M68,72 A3,3 0 1,1 68,72.01 Z"
+            android:fillColor="#FFD700" />
+        <path
+            android:pathData="M72,69 A2.5,2.5 0 1,1 72,69.01 Z"
+            android:fillColor="#FF6347" />
+        <path
+            android:pathData="M65,75 A2,2 0 1,1 65,75.01 Z"
+            android:fillColor="#32CD32" />
+    </group>
+
+    <!-- Delivery Speed Lines -->
+    <group>
+        <path
+            android:pathData="M85,30 L95,25 M85,35 L93,32 M85,40 L91,38"
+            android:strokeColor="#FFFFFF"
+            android:strokeWidth="2"
+            android:strokeLineCap="round"
+            android:strokeAlpha="0.9" />
+    </group>
+
+    <!-- Letter "W" Integration -->
+    <group>
+        <path
+            android:pathData="M25,25 L30,40 L35,30 L40,40 L45,25"
+            android:strokeColor="#FFFFFF"
+            android:strokeWidth="3"
+            android:strokeLineCap="round"
+            android:strokeLineJoin="round" />
+    </group>
+
+</vector>

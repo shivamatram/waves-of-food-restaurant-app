@@ -1,0 +1,114 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Waves Of Food - Brand Logo (Zomato-style Professional) -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="120dp"
+    android:height="120dp"
+    android:viewportWidth="120"
+    android:viewportHeight="120">
+
+    <!-- Professional Gradient Background -->
+    <path
+        android:pathData="M60,8 A52,52 0 1,1 60,112 A52,52 0 1,1 60,8 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:type="radial"
+                android:centerX="60"
+                android:centerY="60"
+                android:gradientRadius="52"
+                android:startColor="#FF6B35"
+                android:centerColor="#E63946"
+                android:endColor="#C1121F" />
+        </aapt:attr>
+    </path>
+
+    <!-- Subtle Inner Ring -->
+    <path
+        android:pathData="M60,12 A48,48 0 1,1 60,108 A48,48 0 1,1 60,12 Z"
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="0.5"
+        android:strokeAlpha="0.2" />
+
+    <!-- Main "W" Brand Mark -->
+    <group android:translateX="60" android:translateY="60">
+        <!-- Primary W Shape -->
+        <path
+            android:pathData="M-24,-12 L-16,16 L-6,-4 L6,16 L14,-12"
+            android:strokeColor="#FFFFFF"
+            android:strokeWidth="5.5"
+            android:strokeLineCap="round"
+            android:strokeLineJoin="round" />
+        
+        <!-- Brand Wave -->
+        <path
+            android:pathData="M-28,22 Q-14,18 0,22 T28,22"
+            android:strokeColor="#FFFFFF"
+            android:strokeWidth="3"
+            android:strokeLineCap="round"
+            android:strokeAlpha="0.9" />
+        
+        <!-- Secondary Wave -->
+        <path
+            android:pathData="M-24,26 Q-12,24 0,26 T24,26"
+            android:strokeColor="#FFFFFF"
+            android:strokeWidth="2"
+            android:strokeLineCap="round"
+            android:strokeAlpha="0.6" />
+    </group>
+
+    <!-- Food Delivery Elements -->
+    <group>
+        <!-- Delivery Container -->
+        <path
+            android:pathData="M80,35 L96,35 A2,2 0 0,1 98,37 L98,48 A2,2 0 0,1 96,50 L80,50 A2,2 0 0,1 78,48 L78,37 A2,2 0 0,1 80,35 Z"
+            android:fillColor="#FFFFFF" />
+        
+        <!-- Container Handle -->
+        <path
+            android:pathData="M82,35 Q88,30 94,35"
+            android:strokeColor="#FFFFFF"
+            android:strokeWidth="2"
+            android:strokeLineCap="round" />
+        
+        <!-- Food Items -->
+        <path
+            android:pathData="M84,40 A2,2 0 1,1 84,40.01 Z"
+            android:fillColor="#FF6B35" />
+        <path
+            android:pathData="M92,40 A2,2 0 1,1 92,40.01 Z"
+            android:fillColor="#FFD700" />
+        <path
+            android:pathData="M82.75,44 L93.25,44 A0.75,0.75 0 0,1 94,44.75 L94,44.75 A0.75,0.75 0 0,1 93.25,45.5 L82.75,45.5 A0.75,0.75 0 0,1 82,44.75 L82,44.75 A0.75,0.75 0 0,1 82.75,44 Z"
+            android:fillColor="#32CD32" />
+    </group>
+
+    <!-- Motion Lines -->
+    <group>
+        <path
+            android:pathData="M25,80 L35,77 M25,85 L32,83 M25,90 L29,89"
+            android:strokeColor="#FFFFFF"
+            android:strokeWidth="2.5"
+            android:strokeLineCap="round"
+            android:strokeAlpha="0.7" />
+    </group>
+
+    <!-- Brand Accents -->
+    <group>
+        <!-- Top Accent -->
+        <path
+            android:pathData="M85,25 A3,3 0 1,1 85,25.01 Z"
+            android:fillColor="#FFFFFF"
+            android:fillAlpha="0.5" />
+        <path
+            android:pathData="M85,25 A1.5,1.5 0 1,1 85,25.01 Z"
+            android:fillColor="#FFFFFF"
+            android:fillAlpha="0.9" />
+        
+        <!-- Bottom Accent -->
+        <path
+            android:pathData="M30,95 A2,2 0 1,1 30,95.01 Z"
+            android:fillColor="#FFFFFF"
+            android:fillAlpha="0.4" />
+    </group>
+
+</vector>

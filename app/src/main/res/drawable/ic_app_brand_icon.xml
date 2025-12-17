@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="48dp"
+    android:height="48dp"
+    android:viewportWidth="48"
+    android:viewportHeight="48">
+    
+    <!-- Ultra Professional App Icon - Zomato Style -->
+    
+    <!-- Solid Background with Rounded Corners -->
+    <path
+        android:pathData="M8,0 L40,0 C44.42,0 48,3.58 48,8 L48,40 C48,44.42 44.42,48 40,48 L8,48 C3.58,48 0,44.42 0,40 L0,8 C0,3.58 3.58,0 8,0 Z"
+        android:fillColor="#E74C3C" />
+    
+    <!-- Clean "W" Text - Centered -->
+    <path
+        android:pathData="M12,30 L15,18 L18,30 L21,22 L24,30 L27,18 L30,30 L33,22 L36,30"
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="2.5"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:fillColor="@android:color/transparent" />
+</vector>

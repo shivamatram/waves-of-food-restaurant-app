@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="40dp"
+    android:height="60dp"
+    android:viewportWidth="40"
+    android:viewportHeight="60">
+    
+    <!-- Cup -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:strokeColor="#2C3E50"
+        android:strokeWidth="2"
+        android:pathData="M10,15 L30,15 L28,50 L12,50 Z" />
+    
+    <!-- Lid -->
+    <path
+        android:fillColor="#2C3E50"
+        android:pathData="M8,15 L32,15 L32,12 L8,12 Z" />
+    
+    <!-- Straw -->
+    <path
+        android:fillColor="#FF6347"
+        android:pathData="M22,5 L24,5 L24,25 L22,25 Z" />
+    
+    <!-- Drink liquid -->
+    <path
+        android:fillColor="#8B4513"
+        android:pathData="M12,18 L28,18 L26,47 L14,47 Z" />
+        
+</vector>

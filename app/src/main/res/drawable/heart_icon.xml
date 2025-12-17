@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="40dp"
+    android:height="40dp"
+    android:viewportWidth="40"
+    android:viewportHeight="40">
+    
+    <!-- White circle background -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M20,5 C30,5 35,10 35,20 C35,30 30,35 20,35 C10,35 5,30 5,20 C5,10 10,5 20,5 Z" />
+    
+    <!-- Red heart -->
+    <path
+        android:fillColor="#C0392B"
+        android:pathData="M20,28 C18,26 12,22 12,17 C12,14 14,12 17,12 C18,12 19,13 20,14 C21,13 22,12 23,12 C26,12 28,14 28,17 C28,22 22,26 20,28 Z" />
+        
+</vector>

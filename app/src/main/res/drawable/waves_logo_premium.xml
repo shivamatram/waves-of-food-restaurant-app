@@ -1,0 +1,123 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="120dp"
+    android:height="120dp"
+    android:viewportWidth="120"
+    android:viewportHeight="120">
+
+    <!-- Premium Gradient Background -->
+    <path
+        android:pathData="M60,8 A52,52 0 1,1 60,112 A52,52 0 1,1 60,8 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:type="radial"
+                android:centerX="60"
+                android:centerY="60"
+                android:gradientRadius="52"
+                android:startColor="#FF6B35"
+                android:centerColor="#E63946"
+                android:endColor="#C1121F" />
+        </aapt:attr>
+    </path>
+
+    <!-- Inner Shadow Ring -->
+    <path
+        android:pathData="M60,12 A48,48 0 1,1 60,108 A48,48 0 1,1 60,12 Z"
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="0.5"
+        android:strokeAlpha="0.3" />
+
+    <!-- Central "W" Logo -->
+    <group android:translateX="60" android:translateY="60">
+        <!-- Main W Shape -->
+        <path
+            android:pathData="M-25,-15 L-18,15 L-8,-5 L2,15 L9,-15"
+            android:strokeColor="#FFFFFF"
+            android:strokeWidth="5"
+            android:strokeLineCap="round"
+            android:strokeLineJoin="round" />
+        
+        <!-- Wave Accent Below W -->
+        <path
+            android:pathData="M-30,20 Q-20,15 -10,20 T10,20 T30,20"
+            android:strokeColor="#FFFFFF"
+            android:strokeWidth="2.5"
+            android:strokeLineCap="round"
+            android:strokeAlpha="0.9" />
+        
+        <!-- Subtle Wave Lines -->
+        <path
+            android:pathData="M-25,25 Q-15,22 -5,25 T15,25"
+            android:strokeColor="#FFFFFF"
+            android:strokeWidth="1.5"
+            android:strokeLineCap="round"
+            android:strokeAlpha="0.6" />
+    </group>
+
+    <!-- Food Delivery Elements -->
+    <group>
+        <!-- Delivery Bag/Box -->
+        <path
+            android:pathData="M77,40 L93,40 A2,2 0 0,1 95,42 L95,54 A2,2 0 0,1 93,56 L77,56 A2,2 0 0,1 75,54 L75,42 A2,2 0 0,1 77,40 Z"
+            android:fillColor="#FFFFFF" />
+        
+        <!-- Bag Handle -->
+        <path
+            android:pathData="M80,40 Q85,35 90,40"
+            android:strokeColor="#FFFFFF"
+            android:strokeWidth="2"
+            android:strokeLineCap="round" />
+        
+        <!-- Food Items -->
+        <path
+            android:pathData="M82,46 A2,2 0 1,1 82,46.01 Z"
+            android:fillColor="#FF6B35" />
+        <path
+            android:pathData="M88,46 A2,2 0 1,1 88,46.01 Z"
+            android:fillColor="#FFD700" />
+        <path
+            android:pathData="M80.75,50 L89.25,50 A0.75,0.75 0 0,1 90,50.75 L90,50.75 A0.75,0.75 0 0,1 89.25,51.5 L80.75,51.5 A0.75,0.75 0 0,1 80,50.75 L80,50.75 A0.75,0.75 0 0,1 80.75,50 Z"
+            android:fillColor="#32CD32" />
+    </group>
+
+    <!-- Speed Indicators -->
+    <group>
+        <path
+            android:pathData="M25,75 L35,72 M25,80 L33,78 M25,85 L31,83"
+            android:strokeColor="#FFFFFF"
+            android:strokeWidth="2"
+            android:strokeLineCap="round"
+            android:strokeAlpha="0.8" />
+    </group>
+
+    <!-- Premium Accent Elements -->
+    <group>
+        <!-- Top Right Accent -->
+        <path
+            android:pathData="M85,25 A3,3 0 1,1 85,25.01 Z"
+            android:fillColor="#FFFFFF"
+            android:fillAlpha="0.4" />
+        <path
+            android:pathData="M85,25 A1.5,1.5 0 1,1 85,25.01 Z"
+            android:fillColor="#FFFFFF"
+            android:fillAlpha="0.8" />
+        
+        <!-- Bottom Left Accent -->
+        <path
+            android:pathData="M30,90 A2,2 0 1,1 30,90.01 Z"
+            android:fillColor="#FFFFFF"
+            android:fillAlpha="0.3" />
+        
+        <!-- Small Sparkles -->
+        <path
+            android:pathData="M95,35 L97,37 L95,39 L93,37 Z"
+            android:fillColor="#FFFFFF"
+            android:fillAlpha="0.6" />
+        <path
+            android:pathData="M20,25 L21.5,26.5 L20,28 L18.5,26.5 Z"
+            android:fillColor="#FFFFFF"
+            android:fillAlpha="0.5" />
+    </group>
+
+</vector>
